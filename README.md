@@ -6,7 +6,7 @@
 </p>
 <p align="center">❝I could've done it father!❞</p>
 <p align="center">
-  <a href="https://arachnis.atabook.org/">ata</a>
+  <a href="https://arachnis.atabook.org/">ATA .ᐟ</a>
 
 <p  
 <p align="center">
