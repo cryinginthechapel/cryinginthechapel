@@ -2,11 +2,12 @@
   <img src="https://komarev.com/ghpvc/?username=YOURNAME&color=E08FBA&label=views">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3c5c37ea-bbbb-4227-86b3-cb00ab6b024c" width="400">
+  <img src="https://github.com/user-attachments/assets/d568ca09-a5a8-4e68-994b-6e8c37e3efea" width="400">
 </p>
 <p align="center">ARACHNIS ・ ❝I could've done it father!❞</p>
 <p align="center">
   <a href="https://arachnis.atabook.org/">ata</a>
+
 <p  
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
