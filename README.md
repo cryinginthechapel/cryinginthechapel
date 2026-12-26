@@ -16,5 +16,3 @@
   </a>
 </p>
 
-
-<img width="4096" height="4096" alt="Untitled150_20261226200615(1)" src="https://github.com/user-attachments/assets/3c5c37ea-bbbb-4227-86b3-cb00ab6b024c" />
