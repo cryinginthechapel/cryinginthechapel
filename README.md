@@ -6,7 +6,7 @@
 </p>
 <p align="center">ARACHNIS ・ ❝I could've done it father!❞</p>
 <p align="center">
-  <a href="(https://arachnis.atabook.org/)">ata</a>&emsp;
+  <a href="(https://arachnis.atabook.org/)">ata</a>
 <p  
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
