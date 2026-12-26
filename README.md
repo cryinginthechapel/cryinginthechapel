@@ -4,9 +4,9 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3c5c37ea-bbbb-4227-86b3-cb00ab6b024c" width="400">
 </p>
-<p align="center">your name ・ a short line about you</p>
+<p align="center">ARACHNIS ・ ❝I could've done it father!❞</p>
 <p align="center">
-  <a href="https://example.com">link one</a>&emsp;
+  <a href="[https://example.com](https://arachnis.atabook.org/)">link one</a>&emsp;
   <a href="https://example.com">link two</a>
   
 <p align="center">
