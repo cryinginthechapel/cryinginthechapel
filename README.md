@@ -5,8 +5,6 @@
   <img src="https://github.com/user-attachments/assets/d568ca09-a5a8-4e68-994b-6e8c37e3efea" width="400">
 </p>
 <p align="center">❝I could've done it father!❞</p>
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/d432b614-33e8-4f1b-9c2a-61827ee7d1e1" width="800">
 
 <p align="center">
   <a href="https://arachnis.atabook.org/">ATA .ᐟ</a>
