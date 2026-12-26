@@ -1,4 +1,3 @@
-<img width="4096" height="4096" alt="Untitled150_20261226200615(1)" src="https://github.com/user-attachments/assets/3d31c8a0-868f-42dd-b52d-e28fe66f88eb" />
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YOURNAME&color=E08FBA&label=views">
 </p>
