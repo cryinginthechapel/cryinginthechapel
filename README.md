@@ -4,7 +4,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d568ca09-a5a8-4e68-994b-6e8c37e3efea" width="400">
 </p>
-<p align="center">ARACHNIS ・ ❝I could've done it father!❞</p>
+<p align="center">❝I could've done it father!❞</p>
 <p align="center">
   <a href="https://arachnis.atabook.org/">ata</a>
 
